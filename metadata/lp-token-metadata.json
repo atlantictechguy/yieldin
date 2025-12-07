@@ -1,0 +1,22 @@
+{
+  "name": "yeildin' 24/7",
+  "symbol": "yieldin' 24/7",
+  "description": "Unified LP token for the Yeildin Protocol - a single-pool AMM aggregating meme coins from multiple launch platforms on Solana. Earn passive yield from dynamic fee collection.",
+  "image": "https://unavatar.io/github/atlantictechguy",
+  "extensions": {
+    "website": "https://github.com/atlantictechguy/yeildin",
+    "github": "https://github.com/atlantictechguy/yeildin"
+  },
+  "tags": [
+    "lp-token",
+    "defi",
+    "amm",
+    "meme-coin-pool",
+    "solana",
+    "yield"
+  ],
+  "creator": {
+    "name": "Yeildin Protocol",
+    "site": "https://github.com/atlantictechguy/yeildin"
+  }
+}

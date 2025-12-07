@@ -1,0 +1,94 @@
+# Anchor/Solana Build Artifacts
+.anchor
+target
+**/*.rs.bk
+test-ledger
+
+# Node.js
+node_modules
+.yarn
+
+# IDE/Editor
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+# NOTE: .env.example is tracked as a template for required environment variables
+
+# Wallet Keys (NEVER commit these!)
+*.json.bak
+*-keypair.json
+wallet.json
+deploy-keypair.json
+authority.json
+test-wallets/
+.mainnet-accounts/*.json
+.mainnet-accounts/authority.json
+scripts/*-keypair.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist
+build
+
+# Test coverage
+coverage
+.nyc_output
+
+# Temporary files
+tmp
+temp
+*.tmp
+/tmp/
+test-output*.log
+
+# Lock files (uncomment if you want to ignore them)
+# package-lock.json
+# yarn.lock
+# Note: Cargo.lock is committed for binary/application crates
+
+# Generated IDL artifacts (optional, may want to track these)
+# target/idl
+# target/types
+
+# Solana test validator files
+test-ledger/
+.validator
+
+# Anchor local network
+.anchor/
+
+# Rust/Cargo
+**/*.rs.bk
+*.pdb
+
+# Development artifacts
+.cache/
+.solana/
+
+# Generated deployment keys (keep these secure!)
+target/deploy/*-keypair.json
+
+# Makefile (if generated)
+Makefile
+
+# Documentation builds
+docs/_build/
+site/
+.mainnet-accounts/*.json
